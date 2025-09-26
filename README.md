@@ -28,6 +28,6 @@ Este proyecto se basa en los principios de **SOFEA**:
 ## 📦 Instalación
 
 ```bash
-git clone https://github.com/javgonzalezvi/veterinaria-admin-frontend.git
+git clone https://github.com/javgonzalezvi/Zipa_AdminUI.git
 cd veterinaria-admin-frontend
 npm install
