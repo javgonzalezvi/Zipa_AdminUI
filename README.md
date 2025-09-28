@@ -1,33 +1,75 @@
-# Zipa_AdminUI
+# Nuxt Minimal Starter
 
-# 🐾 Veterinaria Admin Frontend
+Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
 
-Este repositorio contiene el componente frontend para **administradores** de ZIPA la veterinaria online. El proyecto está construido siguiendo los principios de la arquitectura **SOFEA** (Service-Oriented Front-End Architecture), donde el frontend actúa como cliente independiente, desacoplado de la lógica de negocio del backend, **consumiendo servicios expuestos por APIs REST o GraphQL.**
+## Setup
 
-## 🧱 Arquitectura
-
-Este proyecto se basa en los principios de **SOFEA**:
-
-- **Separación entre el frontend y backend.**
-- **El frontend se encarga del manejo de estados, validaciones y lógica de presentación.**
-- **El backend expone servicios como API REST/GraphQL.**
-- **Autenticación manejada mediante tokens (JWT, OAuth, etc.).**
-
-## ✨ Características principales
-
-- Panel de administración de la veterinaria
-- Gestión de usuarios (clientes y veterinarios)
-- Control de agendas y citas
-- Administración de fichas médicas de mascotas
-- Inventario de productos y servicios
-
-## 🚀 Tecnologías
-
-- 
-
-## 📦 Instalación
+Make sure to install dependencies:
 
 ```bash
-git clone https://github.com/javgonzalezvi/Zipa_AdminUI.git
-cd veterinaria-admin-frontend
+# npm
 npm install
+
+# pnpm
+pnpm install
+
+# yarn
+yarn install
+
+# bun
+bun install
+```
+
+## Development Server
+
+Start the development server on `http://localhost:3000`:
+
+```bash
+# npm
+npm run dev
+
+# pnpm
+pnpm dev
+
+# yarn
+yarn dev
+
+# bun
+bun run dev
+```
+
+## Production
+
+Build the application for production:
+
+```bash
+# npm
+npm run build
+
+# pnpm
+pnpm build
+
+# yarn
+yarn build
+
+# bun
+bun run build
+```
+
+Locally preview production build:
+
+```bash
+# npm
+npm run preview
+
+# pnpm
+pnpm preview
+
+# yarn
+yarn preview
+
+# bun
+bun run preview
+```
+
+Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
